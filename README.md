@@ -23,7 +23,7 @@ Leaflet, QGIS ou MapLibre. Elles alimentent la colonne « Carte » du panneau de
 | Dossier            | Zooms | Tuiles | Calage                                                        |
 |--------------------|-------|--------|---------------------------------------------------------------|
 | `fonds/freycinet/` | 3 à 9 | 8 760  | quadrillage gravé, rectifié par surfaces de Coons ; contrôle sur le tropique du Capricorne à 0,2′ ; correction locale sur la Terre de Diémen et les îles au sud du détroit de Bass (234 tuiles) |
-| `fonds/beautemps/` | 3 à 8 | 4 810  | quadrillage de 10° ; pliure de reliure corrigée (jusqu'à 59 km) ; tropique à 4′, route des frégates gravée conforme aux tables de Rossel ; correction locale sur la Tasmanie (79 tuiles) |
+| `fonds/beautemps/` | 3 à 8 | 4 810  | quadrillage de 10° ; pliure de reliure corrigée (jusqu'à 59 km) ; tropique à 4′, route des frégates gravée conforme aux tables de Rossel ; corrections locales sur la Tasmanie (79 tuiles) et du golfe Huon aux îles Françaises (47 tuiles) |
 | `fonds/beautemps-canal/` | 8 à 13 | 894 | carte particulière du canal d'Entrecasteaux (pl. 4) : bordure graduée à la minute, puis recalage affine sur les fiches du site (0,7 km en médiane) |
 | `fonds/flinders/`  | 3 à 9 | 7 468  | quadrillage de 5°, longitudes de Greenwich ; 135° en double filet ; déformation du papier corrigée (jusqu'à 11,5 km) |
 
