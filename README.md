@@ -22,10 +22,15 @@ Leaflet, QGIS ou MapLibre. Elles alimentent la colonne « Carte » du panneau de
 
 | Dossier            | Zooms | Tuiles | Calage                                                        |
 |--------------------|-------|--------|---------------------------------------------------------------|
-| `fonds/freycinet/` | 3 à 9 | 8 760  | quadrillage gravé, rectifié par surfaces de Coons ; contrôle sur le tropique du Capricorne à 0,2′ |
+| `fonds/freycinet/` | 3 à 9 | 8 760  | quadrillage gravé, rectifié par surfaces de Coons ; contrôle sur le tropique du Capricorne à 0,2′ ; correction locale sur la Terre de Diémen et les îles au sud du détroit de Bass (234 tuiles) |
 | `fonds/beautemps/` | 3 à 8 | 4 810  | quadrillage de 10° ; pliure de reliure corrigée (jusqu'à 59 km) ; tropique à 4′, route des frégates gravée conforme aux tables de Rossel ; correction locale sur la Tasmanie (79 tuiles) |
 | `fonds/beautemps-canal/` | 8 à 13 | 894 | carte particulière du canal d'Entrecasteaux (pl. 4) : bordure graduée à la minute, puis recalage affine sur les fiches du site (0,7 km en médiane) |
 | `fonds/flinders/`  | 3 à 9 | 7 468  | quadrillage de 5°, longitudes de Greenwich ; 135° en double filet ; déformation du papier corrigée (jusqu'à 11,5 km) |
+
+**Correction de Freycinet sur la Tasmanie.** Calée sur son quadrillage, la carte place la Terre de Diémen
+trop à l'est, de 5 à 35 km. Elle y est recalée sur la côte moderne à partir de 55 amers (16,4 km d'écart
+médian avant, 0,9 km après), et la correction s'annule en mer : le continent ne bouge pas. Scripts et tuiles
+d'origine dans `02_Cartes/fond_leaflet_freycinet/`, méthode dans son sous-dossier `tasmanie/`.
 
 Au-delà du zoom 9, la couche est agrandie (`maxNativeZoom: 9`). Les longitudes de Freycinet
 sont comptées depuis Paris : on ajoute 2°20′14″ pour passer à Greenwich, d'où les bornes
